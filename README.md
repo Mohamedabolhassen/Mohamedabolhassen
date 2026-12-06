@@ -17,7 +17,7 @@
 <p align="left">
   Hello there!  Welcome to my page! I'm <b>Mohamed Abolhassen</b>, a Backend Developer from Egypt 🇪🇬. 
   <br><br>
-  I specialize in <b>PHP</b>, <b>Laravel</b>, and <b>Symfony</b>. I focus on building scalable APIs, optimizing databases, and writing clean, maintainable code. Passionate about backend architecture, performance tuning, and delivering reliable systems. 
+  I specialize in <b>PHP</b>, <b>Laravel</b>, and  I focus on building scalable APIs, optimizing databases, and writing clean, maintainable code. Passionate about backend architecture, performance tuning, and delivering reliable systems. 
   <br><br>
   - 📫 How to reach me: <b>mohamedaboaelhassan@gmail.com</b>
 </p>
