@@ -47,7 +47,7 @@
 **Description:** A scalable Commerce built with PHP and MySQL  for online stores. 
 **Tech Stack:** PHP,MySQL,n8n
 <br>
-[ View Repository](https://github.com/Mohamedabolhassen/dron_store) | [ NO Live Demo](https://lnkd.in/p/dx2FSRM7)
+[ View Repository](https://github.com/Mohamedabolhassen/dron_store) | [  Live video](https://lnkd.in/p/dx2FSRM7)
 <br clear="right"/>
 
 <br>
