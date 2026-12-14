@@ -47,18 +47,18 @@
 **Description:** A scalable Commerce built with PHP and MySQL  for online stores. 
 **Tech Stack:** PHP,MySQL,n8n
 <br>
-[ View Repository](https://github.com/Mohamedabolhassen/dron_store) | [ NO Live Demo](YOUR_LIVE_LINK)
+[ View Repository](https://github.com/Mohamedabolhassen/dron_store) | [ NO Live Demo](https://lnkd.in/p/dx2FSRM7)
 <br clear="right"/>
 
 <br>
 
-###  Task Manager System
-<img src="https://via.placeholder.com/150x80?text=Project+Image" align="right" width="150" style="border-radius: 5px; margin-left: 10px;" />
+###  Full Blog System
+<img src="https://raw.githubusercontent.com/Mohamedabolhassen/full-blog-system/refs/heads/main/public/logo-light-bg.png" width="150" style="border-radius: 5px; margin-left: 10px;" />
 
-**Description:** A microservices architecture application built with Symfony and PostgreSQL.
-**Tech Stack:** PHP, Symfony, PostgreSQL.
+**Description:** A full-featured blog system built with Laravel, featuring user authentication, post management, and a clean, responsive interface.
+**Tech Stack:** PHP, Laravel, Mysql.
 <br>
-[ View Repository](https://github.com/Mohamedabolhassen/PROJECT-NAME-2) | [ Live Demo](YOUR_LIVE_LINK)
+[ View Repository](https://github.com/Mohamedabolhassen/full-blog-system) | [ Live Demo](YOUR_LIVE_LINK)
 <br clear="right"/>
 
 <br>
