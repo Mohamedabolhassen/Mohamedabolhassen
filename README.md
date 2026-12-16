@@ -6,7 +6,7 @@
 
 <!-- Backend Developer Image -->
 <div align="center">
-  <img src="./assets/backend-developer.webp" width="600" alt="Backend Developer - PHP & Laravel" />
+  <img src="blob:https://chatgpt.com/819c2321-7e9b-4232-858f-b81c1af09e12" width="600" alt="Backend Developer - PHP & Laravel" />
 </div>
 
 <br>
