@@ -4,10 +4,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a7bd5,100:3a6073&height=160&section=header&text=Hello%20There!%20I'm%20Mohamed%20Abolhassen&fontSize=35&fontAlignY=40&animation=twinkling" width="100%" />
 </div>
 
-<!-- Backend Developer Image -->
-<div align="center">
-  <img src="blob:https://chatgpt.com/819c2321-7e9b-4232-858f-b81c1af09e12" width="600" alt="Backend Developer - PHP & Laravel" />
-</div>
+
 
 <br>
 
