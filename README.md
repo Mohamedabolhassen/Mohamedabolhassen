@@ -50,21 +50,25 @@ Passionate about backend architecture, performance, and delivering reliable syst
 
 ### 🛒 Full Commerce + n8n API
 
-A scalable e-commerce project built with PHP and MySQL for online stores.
+<a href="https://github.com/Mohamedabolhassen/dron_store"><img src="dron-store.svg" width="820" alt="dron_store — PHP and MySQL e-commerce with an n8n chat assistant" /></a>
+
+A scalable e-commerce project built with PHP and MySQL for online stores: storefront, cart, checkout, order tracking and a separate admin panel, with an n8n chat assistant on top.
 
 **Tech Stack:** PHP, MySQL, n8n
 
-[View Repository](https://github.com/Mohamedabolhassen/dron_store) | [Live Video](https://lnkd.in/p/dx2FSRM7)
+[View Repository](https://github.com/Mohamedabolhassen/dron_store) | [Watch the walkthrough](https://lnkd.in/p/dx2FSRM7)
 
 ---
 
 ### 📝 Full Blog System
 
-A full-featured blog system built with Laravel, featuring authentication, post management, and a clean responsive interface.
+<a href="https://github.com/Mohamedabolhassen/full-blog-system"><img src="https://raw.githubusercontent.com/Mohamedabolhassen/full-blog-system/main/public/Arabic%20Blog%20UI%20Design%20System%20Collection.png" width="820" alt="Full Blog System — the screens of the blog, from home page to dashboard" /></a>
+
+A full-featured blog system built with Laravel, featuring authentication, post management, comments and a clean responsive interface.
 
 **Tech Stack:** PHP, Laravel, MySQL
 
-[View Repository](https://github.com/Mohamedabolhassen/full-blog-system) | [Live Demo](YOUR_LIVE_LINK)
+[View Repository](https://github.com/Mohamedabolhassen/full-blog-system)
 
 <br>
 
